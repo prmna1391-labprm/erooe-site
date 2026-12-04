@@ -9,7 +9,11 @@
 <meta property="og:description" content="ما چیزهایی می‌سازیم که می‌مانند.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0D0D0E">
+<meta name="color-scheme" content="dark">
 <meta name="author" content="پرهام ناظمی — بنیان‌گذار و صاحب EROOE">
+<link rel="canonical" href="https://prmna1391-labprm.github.io/erooe-site/">
+<meta property="og:url" content="https://prmna1391-labprm.github.io/erooe-site/">
+<meta property="og:locale" content="fa_IR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='22' cy='32' r='13' fill='none' stroke='%23E9E7E4' stroke-width='7'/%3E%3Ccircle cx='43' cy='32' r='13' fill='none' stroke='%23D63A42' stroke-width='7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -143,7 +147,10 @@ body.menu-open .head-actions .btn{opacity:0;pointer-events:none}
 .hero-title em{font-style:normal;color:var(--copper)}
 .hero-sub{max-width:44rem;margin-top:1.5rem;font-size:clamp(1rem,1.4vw,1.18rem);color:var(--ink2)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.4rem}
-.hero-scroll{display:inline-flex;align-items:center;gap:1rem;margin-top:3.2rem;font-size:.82rem;color:var(--ink2);align-self:flex-start}
+.hero-proof{margin-top:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem 2rem;max-width:980px;padding-top:1.4rem;border-top:1px solid var(--line)}
+.hero-proof-k{display:block;font-size:.92rem;font-weight:800;color:var(--ink);margin-bottom:.25rem}
+.hero-proof-v{display:block;font-size:.8rem;color:var(--ink2);line-height:1.8}
+.hero-scroll{display:inline-flex;align-items:center;gap:1rem;margin-top:2.2rem;font-size:.82rem;color:var(--ink2);align-self:flex-start}
 .hs-line{position:relative;width:1px;height:46px;background:var(--line);overflow:hidden}
 .hs-line::after{content:'';position:absolute;top:-45%;left:0;width:100%;height:45%;background:var(--copper);animation:drip 2.2s var(--ease) infinite}
 @keyframes drip{to{top:130%}}
@@ -602,7 +609,12 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
         <a href="#contact" class="btn btn-primary">شروع همکاری <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a href="#projects" class="btn btn-ghost">مشاهدهٔ پروژه‌ها</a>
       </div>
-      <div class="hero-scroll fade" style="--fd:.9s">
+      <div class="hero-proof fade" style="--fd:.84s" aria-label="ویژگی‌های همکاری">
+        <div class="hero-proof-item"><span class="hero-proof-k">از ایده تا اجرا</span><span class="hero-proof-v">همراهی کامل در همهٔ مراحل</span></div>
+        <div class="hero-proof-item"><span class="hero-proof-k">پاسخ‌گویی مستقیم</span><span class="hero-proof-v">بدون واسطه، گفت‌وگو با سازنده</span></div>
+        <div class="hero-proof-item"><span class="hero-proof-k">کیفیتِ قابل‌سنجش</span><span class="hero-proof-v">معیار روشن، تحویل مرحله‌ای</span></div>
+      </div>
+      <div class="hero-scroll fade" style="--fd:.96s">
         <span class="hs-line" aria-hidden="true"></span>
         <span>برای کاوش، به پایین اسکرول کنید</span>
       </div>
@@ -1130,7 +1142,11 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
 
           <div class="c-social">
             <h3 class="mini-label">شروع سریع</h3>
-            <a class="btn btn-primary btn-sm" href="mailto:prm.na1391@gmail.com" style="margin-top:.9rem">ارسال ایمیل مستقیم <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <div style="display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.9rem">
+              <a class="btn btn-primary btn-sm" href="mailto:prm.na1391@gmail.com">ارسال ایمیل مستقیم <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <button type="button" class="btn btn-ghost btn-sm" id="copyEmailBtn" data-email="prm.na1391@gmail.com" aria-label="کپی آدرس ایمیل">کپی ایمیل</button>
+            </div>
+            <p class="note" style="margin-top:1rem">برای همکاری، معرفی پروژه یا رزومه، همین ایمیل کافی است.</p>
           </div>
 
         </aside>
@@ -1152,7 +1168,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
       </div>
     </div>
     <div class="foot-base">
-      <span>© <bdi dir="ltr">EROOE</bdi> — تمامی حقوق محفوظ است. مالک: پرهام ناظمی.</span>
+      <span>© <span id="footYear">2026</span> <bdi dir="ltr">EROOE</bdi> — تمامی حقوق محفوظ است. مالک: پرهام ناظمی.</span>
       <span>طراحی و توسعه: پرهام ناظمی — دانش‌آموز و بنیان‌گذار.</span>
       <a href="#home" class="to-top">بازگشت به بالا <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a>
     </div>
@@ -1165,7 +1181,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
   <div class="modal-panel">
     <button class="modal-x" id="pmClose" data-close aria-label="بستن"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
     <div class="pm-head"><span class="tag">پروژهٔ اختصاصی EROOE</span></div>
-    <div class="pm-media"><img id="pmImg" src="" alt="" width="1600" height="900"></div>
+    <div class="pm-media"><img id="pmImg" src="" alt="" width="1600" height="900" loading="lazy" decoding="async"></div>
     <div class="pm-body">
       <div class="pm-meta">
         <span class="chip" id="pmCat"></span>
@@ -1502,6 +1518,26 @@ const stObs=new IntersectionObserver(es=>{
   es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-active');stObs.unobserve(e.target)}});
 },{threshold:.45});
 $$('.proc-step').forEach(s=>stObs.observe(s));
+
+/* ---------- کپی ایمیل ---------- */
+const copyEmailBtn=$('#copyEmailBtn');
+if(copyEmailBtn){
+  copyEmailBtn.addEventListener('click',async()=>{
+    const email=copyEmailBtn.getAttribute('data-email')||'';
+    try{
+      await navigator.clipboard.writeText(email);
+      toast('آدرس ایمیل کپی شد.','check');
+    }catch{
+      const ta=document.createElement('textarea');
+      ta.value=email; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      toast('آدرس ایمیل کپی شد.','check');
+    }
+  });
+}
+
+const footYear=document.getElementById('footYear');
+if(footYear){const y=String(new Date().getFullYear()); footYear.textContent=y.replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);}
 
 /* ---------- آکاردئون سؤالات متداول ---------- */
 $$('.faq-item').forEach(item=>{
