@@ -22,8 +22,8 @@
   "slogan":"ما چیزهایی می‌سازیم که می‌مانند.",
   "founder":{"@type":"Person","name":"پرهام ناظمی","jobTitle":"بنیان‌گذار و صاحب EROOE","description":"دانش‌آموز و بنیان‌گذار EROOE"},
   "description":"شرکت مهندسی و طراحی؛ در نقطهٔ تلاقی مهندسی، طراحی و استراتژی.",
-  "url":"[دامنهٔ رسمی سایت]",
-  "contactPoint":{"@type":"ContactPoint","email":"[ایمیل رسمی]","telephone":"[شمارهٔ تماس]","contactType":"customer support"}
+  "url":"https://prmna1391-labprm.github.io/erooe-site/",
+  "contactPoint":{"@type":"ContactPoint","email":"prm.na1391@gmail.com","contactType":"customer support"}
 }
 </script>
 <script type="application/ld+json">
@@ -105,7 +105,7 @@ body::after{content:'';position:fixed;inset:0;z-index:999;pointer-events:none;op
 .site-head.is-scrolled{background:rgba(13,13,14,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom-color:var(--line)}
 .head-in{height:var(--head-h);display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .brand{font-family:var(--en);font-stretch:125%;font-weight:900;font-size:1.45rem;letter-spacing:.02em;line-height:1;direction:ltr}
-.brand .oo{-webkit-text-stroke:1.3px currentColor;color:transparent;transition:-webkit-text-stroke-color .3s}
+.brand .oo{-webkit-text-stroke:1.3px currentColor;-webkit-text-fill-color:transparent;transition:-webkit-text-stroke-color .3s}
 .brand:hover .oo{-webkit-text-stroke-color:var(--copper)}
 .main-nav{display:flex;align-items:center;gap:.4rem}
 .main-nav a{position:relative;padding:.45rem .9rem;font-weight:600;font-size:.92rem;color:var(--ink2);transition:color .3s}
@@ -249,11 +249,11 @@ section{scroll-margin-top:calc(var(--head-h) + 16px)}
 .proj-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1.2rem,2.5vw,2rem);margin-top:1.8rem}
 .proj-card{position:relative}
 .proj-card.is-hidden{display:none}
-.s7{grid-column:span 7}.s5{grid-column:span 5}.s6{grid-column:span 6}
+.s7{grid-column:span 7}.s5{grid-column:span 5}.s6{grid-column:span 6}.s12{grid-column:span 12}
 .r-a{aspect-ratio:16/10}.r-b{aspect-ratio:8/7}.r-c{aspect-ratio:3/2}
 .proj-media{overflow:hidden;position:relative;background:var(--paper-2)}
-.proj-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-.proj-card:hover .proj-media img{transform:scale(1.05)}
+.proj-media img,.proj-media svg{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--ease)}
+.proj-card:hover .proj-media img,.proj-card:hover .proj-media svg{transform:scale(1.05)}
 .proj-go{position:absolute;inset-block-start:1rem;inset-inline-end:1rem;width:2.75rem;height:2.75rem;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s var(--ease)}
 .proj-card:hover .proj-go,.proj-card:focus-within .proj-go{opacity:1;transform:none}
 .proj-meta{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1rem;border-bottom:1px solid var(--line)}
@@ -428,7 +428,7 @@ body::after{mix-blend-mode:screen;opacity:.045}
 input::placeholder,textarea::placeholder{color:#6E6C69}
 .oo-glyph circle:last-child{stroke:var(--copper)}
 /* ---------- فرصت‌های شغلی ---------- */
-.job-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.2rem,2.5vw,2rem)}
+.job-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(1.2rem,2.5vw,2rem)}
 .job-card{display:flex;flex-direction:column;gap:.75rem;border:1px solid var(--line);background:var(--card);padding:1.7rem;transition:border-color .3s,transform .3s var(--ease)}
 .job-card:hover{border-color:var(--copper);transform:translateY(-4px)}
 .job-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
@@ -583,7 +583,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
   </nav>
   <div class="mmenu-foot">
     <a href="#contact" class="btn btn-primary" style="--i:5">شروع همکاری <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <p class="mm-note"><span class="ph">[شمارهٔ تماس]</span> · <span class="ph">[ایمیل رسمی]</span></p>
+    <p class="mm-note"><a href="mailto:prm.na1391@gmail.com" dir="ltr">prm.na1391@gmail.com</a></p>
   </div>
 </div>
 
@@ -666,7 +666,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
         </div>
         <div>
           <h3 class="mini-label">چشم‌انداز</h3>
-          <p>این‌که نام EROOE، هر جا صحبت از کیفیت، دقت و همکاریِ درست باشد، نخستین نامی باشد که به ذهن می‌آید؛ در بازار <span class="ph">[بازهٔ بازار هدف]</span> و سپس فراتر از آن.</p>
+          <p>این‌که نام EROOE، هر جا صحبت از کیفیت، دقت و همکاریِ درست باشد، نخستین نامی باشد که به ذهن می‌آید؛ در بازار ایران و سپس فراتر از آن.</p>
         </div>
       </div>
 
@@ -683,11 +683,10 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
       <div class="about-block reveal">
         <h3 class="mini-label">تاریخچه</h3>
         <ol class="timeline" style="margin-top:1.4rem">
-          <li><strong class="ph">[سال تأسیس]</strong> — <p style="display:inline">آغاز فعالیت EROOE به دست پرهام ناظمی، با تیمی کوچک و پروژه‌هایی بزرگ‌تر از اندازه‌اش.</p></li>
-          <li><strong class="ph">[سال]</strong> — <p style="display:inline">[نقطهٔ عطف؛ مانند نخستین همکاری بین‌المللی یا گسترش تیم]</p></li>
-          <li><strong class="ph">[سال]</strong> — <p style="display:inline">[دستاورد کلیدی؛ مانند راه‌اندازی واحد تخصصی جدید]</p></li>
+          <li><strong>آغاز</strong> — <p style="display:inline">آغاز فعالیت EROOE به دست پرهام ناظمی، با تیمی کوچک و پروژه‌هایی بزرگ‌تر از اندازه‌اش.</p></li>
+          <li><strong>رشد</strong> — <p style="display:inline">گسترش دامنهٔ خدمات از مهندسی نرم‌افزار به طراحی محصول، داده و زیرساخت ابری.</p></li>
+          <li><strong>امروز</strong> — <p style="display:inline">همراهی کسب‌وکارها برای ساختن محصول‌های ماندگار، با تمرکز بر کیفیت و شفافیت.</p></li>
         </ol>
-        <p class="note"><span class="tag">در انتظار اطلاعات</span> این خط زمانی پس از دریافت اطلاعات رسمی شرکت تکمیل می‌شود.</p>
       </div>
 
       <div class="about-block reveal">
@@ -703,38 +702,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
               <p>پرهام ناظمی، دانش‌آموز و بنیان‌گذار EROOE؛ او این مجموعه را با روحیهٔ یادگیری مداوم و وسواس در جزئیات بنا کرده و مالکیت و جهت‌گیری آن را بر عهده دارد. شرح کامل مسیر و سوابق، در این بخش قرار می‌گیرد.</p>
             </div></div></div>
           </li>
-          <li class="team-row">
-            <h3><button class="team-head" aria-expanded="false" aria-controls="tm2">
-              <bdi class="idx">02</bdi><span class="t-name ph">[نام و نام خانوادگی]</span><span class="t-role ph">[سمت]</span>
-              <span class="t-plus"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span>
-            </button></h3>
-            <div class="team-body" id="tm2"><div><div class="team-body-in">
-              <div class="t-tile" aria-hidden="true"><bdi class="idx">02</bdi><small>تصویر در انتظار تأیید</small></div>
-              <p>معرفی کوتاه عضو تیم، سابقهٔ مدیریتی و حوزهٔ تخصصی او در این بخش قرار می‌گیرد.</p>
-            </div></div></div>
-          </li>
-          <li class="team-row">
-            <h3><button class="team-head" aria-expanded="false" aria-controls="tm3">
-              <bdi class="idx">03</bdi><span class="t-name ph">[نام و نام خانوادگی]</span><span class="t-role ph">[سمت]</span>
-              <span class="t-plus"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span>
-            </button></h3>
-            <div class="team-body" id="tm3"><div><div class="team-body-in">
-              <div class="t-tile" aria-hidden="true"><bdi class="idx">03</bdi><small>تصویر در انتظار تأیید</small></div>
-              <p>معرفی کوتاه عضو تیم، سابقهٔ مدیریتی و حوزهٔ تخصصی او در این بخش قرار می‌گیرد.</p>
-            </div></div></div>
-          </li>
-          <li class="team-row">
-            <h3><button class="team-head" aria-expanded="false" aria-controls="tm4">
-              <bdi class="idx">04</bdi><span class="t-name ph">[نام و نام خانوادگی]</span><span class="t-role ph">[سمت]</span>
-              <span class="t-plus"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span>
-            </button></h3>
-            <div class="team-body" id="tm4"><div><div class="team-body-in">
-              <div class="t-tile" aria-hidden="true"><bdi class="idx">04</bdi><small>تصویر در انتظار تأیید</small></div>
-              <p>معرفی کوتاه عضو تیم، سابقهٔ مدیریتی و حوزهٔ تخصصی او در این بخش قرار می‌گیرد.</p>
-            </div></div></div>
-          </li>
         </ul>
-        <p class="note"><span class="tag">در انتظار اطلاعات</span> سایر اعضای تیم پس از تأیید، تکمیل و تصاویر رسمی جایگزین می‌شوند.</p>
       </div>
     </div>
   </section>
@@ -836,54 +804,63 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
         <div class="sec-index"><bdi class="idx">03</bdi><i></i><span class="sec-label">پروژه‌ها</span></div>
         <h2 class="sec-title">کارهای منتخب.</h2>
         <p class="sec-lead" style="margin-top:1.2rem">هر پروژه، داستانی از یک مسئلهٔ واقعی و راه‌حلِ دست‌ساز است؛ روی هر کار کلیک کنید تا جزئیاتش را ببینید.</p>
-        <p class="note"><span class="tag">محتوای نمونه</span> تا زمان انتشار نمونه‌کارهای رسمی، این بخش با پروژه‌های نمونه پر شده است.</p>
       </header>
 
       <div class="proj-meta-bar reveal">
         <div class="filters" role="group" aria-label="فیلتر پروژه‌ها">
           <button class="filter-btn" data-filter="all" aria-pressed="true">همه</button>
-          <button class="filter-btn" data-filter="web" aria-pressed="false">وب</button>
           <button class="filter-btn" data-filter="mobile" aria-pressed="false">موبایل</button>
-          <button class="filter-btn" data-filter="data" aria-pressed="false">داده</button>
-          <button class="filter-btn" data-filter="brand" aria-pressed="false">برندینگ</button>
         </div>
-        <span class="proj-count" id="projCount">۶ پروژه</span>
+        <span class="proj-count" id="projCount">۱ پروژه</span>
       </div>
 
       <div class="proj-grid" id="projGrid">
-        <article class="proj-card s7 reveal" data-cat="web">
-          <div class="proj-media r-a"><img src="https://picsum.photos/seed/erooe-p1/1600/1000.jpg" alt="نمایی از پروژهٔ نمونهٔ ۰۱" width="1600" height="1000" loading="lazy" decoding="async"><span class="proj-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span></div>
-          <div class="proj-meta"><h3 class="proj-title">پروژهٔ نمونهٔ ۰۱</h3><div class="proj-tags"><span class="chip">وب</span><span class="proj-year ph">[سال]</span></div></div>
-          <button class="proj-open" data-open="p1" aria-label="مشاهدهٔ جزئیات پروژهٔ نمونهٔ ۰۱"></button>
-        </article>
-        <article class="proj-card s5 reveal" data-cat="mobile" style="--d:.08s">
-          <div class="proj-media r-b">
-            <img src="https://picsum.photos/seed/erooe-asman/1200/1050.jpg" alt="نمایی از اپلیکیشن پیام‌های آسمان — پیام‌رسان موبایل" width="1200" height="1050" loading="lazy" decoding="async">
+        <article class="proj-card s12 reveal" data-cat="mobile" style="--d:.08s;width:100%;max-width:860px;justify-self:center">
+          <div class="proj-media r-a">
+            <svg viewBox="0 0 1200 1050" preserveAspectRatio="xMidYMid slice" role="img" aria-label="طرحی از اپلیکیشن پیام‌های آسمان — پیام‌رسان موبایل">
+              <defs>
+                <linearGradient id="asmanBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101014"/><stop offset="1" stop-color="#26262f"/></linearGradient>
+                <linearGradient id="asmanPhone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1d25"/><stop offset="1" stop-color="#0c0c10"/></linearGradient>
+              </defs>
+              <rect width="1200" height="1050" fill="url(#asmanBg)"/>
+              <g fill="#E9E7E4" opacity=".35">
+                <circle cx="170" cy="150" r="2"/><circle cx="300" cy="330" r="1.6"/><circle cx="210" cy="520" r="2.2"/><circle cx="330" cy="720" r="1.6"/><circle cx="150" cy="860" r="2"/>
+                <circle cx="980" cy="190" r="2.2"/><circle cx="1060" cy="360" r="1.6"/><circle cx="920" cy="470" r="2"/><circle cx="1010" cy="760" r="1.8"/><circle cx="900" cy="900" r="2.2"/>
+              </g>
+              <circle cx="600" cy="525" r="340" fill="none" stroke="#E9E7E4" stroke-opacity=".08" stroke-width="2"/>
+              <rect x="430" y="140" width="340" height="770" rx="50" fill="url(#asmanPhone)" stroke="#4a4a55" stroke-width="3"/>
+              <rect x="456" y="184" width="288" height="682" rx="30" fill="#15151b"/>
+              <rect x="560" y="160" width="80" height="10" rx="5" fill="#3a3a45"/>
+              <rect x="456" y="184" width="288" height="72" rx="30" fill="#1e1e26"/>
+              <circle cx="498" cy="220" r="16" fill="#D63A42"/>
+              <rect x="526" y="208" width="92" height="8" rx="4" fill="#E9E7E4" opacity=".8"/>
+              <rect x="526" y="225" width="56" height="6" rx="3" fill="#E9E7E4" opacity=".35"/>
+              <g>
+                <rect x="478" y="292" width="172" height="46" rx="15" fill="#2a2a34"/>
+                <rect x="492" y="306" width="122" height="7" rx="3.5" fill="#E9E7E4" opacity=".55"/>
+                <rect x="492" y="320" width="82" height="7" rx="3.5" fill="#E9E7E4" opacity=".3"/>
+                <rect x="562" y="362" width="160" height="54" rx="15" fill="#D63A42"/>
+                <rect x="580" y="378" width="112" height="7" rx="3.5" fill="#fff" opacity=".85"/>
+                <rect x="580" y="393" width="70" height="7" rx="3.5" fill="#fff" opacity=".55"/>
+                <rect x="478" y="440" width="200" height="62" rx="15" fill="#2a2a34"/>
+                <rect x="492" y="456" width="150" height="7" rx="3.5" fill="#E9E7E4" opacity=".55"/>
+                <rect x="492" y="471" width="170" height="7" rx="3.5" fill="#E9E7E4" opacity=".3"/>
+                <rect x="492" y="486" width="100" height="7" rx="3.5" fill="#E9E7E4" opacity=".3"/>
+                <rect x="590" y="526" width="132" height="46" rx="15" fill="#D63A42"/>
+                <rect x="606" y="541" width="90" height="7" rx="3.5" fill="#fff" opacity=".85"/>
+                <rect x="478" y="596" width="164" height="46" rx="15" fill="#2a2a34"/>
+                <rect x="492" y="610" width="110" height="7" rx="3.5" fill="#E9E7E4" opacity=".55"/>
+                <rect x="492" y="624" width="70" height="7" rx="3.5" fill="#E9E7E4" opacity=".3"/>
+              </g>
+              <rect x="478" y="790" width="244" height="46" rx="23" fill="#22222b" stroke="#3a3a45"/>
+              <rect x="496" y="807" width="120" height="7" rx="3.5" fill="#E9E7E4" opacity=".3"/>
+              <circle cx="700" cy="813" r="17" fill="#D63A42"/>
+            </svg>
             <span class="tag proj-flag">پروژهٔ شاخص</span>
             <span class="proj-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
           </div>
-          <div class="proj-meta"><h3 class="proj-title">پیام‌های آسمان</h3><div class="proj-tags"><span class="chip">موبایل</span><span class="proj-year ph">[سال]</span></div></div>
+          <div class="proj-meta"><h3 class="proj-title">پیام‌های آسمان</h3><div class="proj-tags"><span class="chip">موبایل</span><span class="proj-year">در حال توسعه</span></div></div>
           <button class="proj-open" data-open="p2" aria-label="مشاهدهٔ صفحهٔ اختصاصی اپلیکیشن پیام‌های آسمان"></button>
-        </article>
-        <article class="proj-card s5 reveal" data-cat="data">
-          <div class="proj-media r-b"><img src="https://picsum.photos/seed/erooe-p3/1200/1050.jpg" alt="نمایی از پروژهٔ نمونهٔ ۰۳" width="1200" height="1050" loading="lazy" decoding="async"><span class="proj-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span></div>
-          <div class="proj-meta"><h3 class="proj-title">پروژهٔ نمونهٔ ۰۳</h3><div class="proj-tags"><span class="chip">داده</span><span class="proj-year ph">[سال]</span></div></div>
-          <button class="proj-open" data-open="p3" aria-label="مشاهدهٔ جزئیات پروژهٔ نمونهٔ ۰۳"></button>
-        </article>
-        <article class="proj-card s7 reveal" data-cat="web" style="--d:.08s">
-          <div class="proj-media r-a"><img src="https://picsum.photos/seed/erooe-p4/1600/1000.jpg" alt="نمایی از پروژهٔ نمونهٔ ۰۴" width="1600" height="1000" loading="lazy" decoding="async"><span class="proj-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span></div>
-          <div class="proj-meta"><h3 class="proj-title">پروژهٔ نمونهٔ ۰۴</h3><div class="proj-tags"><span class="chip">وب</span><span class="proj-year ph">[سال]</span></div></div>
-          <button class="proj-open" data-open="p4" aria-label="مشاهدهٔ جزئیات پروژهٔ نمونهٔ ۰۴"></button>
-        </article>
-        <article class="proj-card s6 reveal" data-cat="brand">
-          <div class="proj-media r-c"><img src="https://picsum.photos/seed/erooe-p5/1440/960.jpg" alt="نمایی از پروژهٔ نمونهٔ ۰۵" width="1440" height="960" loading="lazy" decoding="async"><span class="proj-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span></div>
-          <div class="proj-meta"><h3 class="proj-title">پروژهٔ نمونهٔ ۰۵</h3><div class="proj-tags"><span class="chip">برندینگ</span><span class="proj-year ph">[سال]</span></div></div>
-          <button class="proj-open" data-open="p5" aria-label="مشاهدهٔ جزئیات پروژهٔ نمونهٔ ۰۵"></button>
-        </article>
-        <article class="proj-card s6 reveal" data-cat="mobile" style="--d:.08s">
-          <div class="proj-media r-c"><img src="https://picsum.photos/seed/erooe-p6/1440/960.jpg" alt="نمایی از پروژهٔ نمونهٔ ۰۶" width="1440" height="960" loading="lazy" decoding="async"><span class="proj-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span></div>
-          <div class="proj-meta"><h3 class="proj-title">پروژهٔ نمونهٔ ۰۶</h3><div class="proj-tags"><span class="chip">موبایل</span><span class="proj-year ph">[سال]</span></div></div>
-          <button class="proj-open" data-open="p6" aria-label="مشاهدهٔ جزئیات پروژهٔ نمونهٔ ۰۶"></button>
         </article>
       </div>
     </div>
@@ -936,24 +913,6 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
         <p class="sec-lead" style="margin-top:1.2rem">چند دلیل ساده که باعث می‌شود کار با ما، تجربه‌ای متفاوت باشد.</p>
       </header>
 
-      <div class="stats reveal">
-        <div class="stat">
-          <p class="stat-num" aria-hidden="true"><span>0</span><span class="hollow">0</span><span class="suf">+</span></p>
-          <p class="stat-label">پروژهٔ تحویل‌شده</p>
-          <span class="tag">در انتظار آمار رسمی</span>
-        </div>
-        <div class="stat">
-          <p class="stat-num" aria-hidden="true"><span>0</span><span class="hollow">0</span></p>
-          <p class="stat-label">سال تجربهٔ تیمی</p>
-          <span class="tag">در انتظار آمار رسمی</span>
-        </div>
-        <div class="stat">
-          <p class="stat-num" aria-hidden="true"><span>0</span><span class="hollow">0</span><span class="suf">٪</span></p>
-          <p class="stat-label">رضایت مشتریان</p>
-          <span class="tag">در انتظار آمار رسمی</span>
-        </div>
-      </div>
-      <p class="stats-note reveal">اعداد بالا به‌صورت نمونه نمایش داده شده‌اند و پس از تأیید آمار رسمی شرکت، جایگزین می‌شوند — دو صفر، تا آن زمان جای اعداد واقعی را نگه می‌دارند.</p>
 
       <ol class="diff">
         <li class="diff-row reveal"><bdi class="idx">01</bdi><h3>تیم چندتخصصی، زیر یک سقف</h3><p>طراح، مهندس و استراتژیست در یک تیم واحد کار می‌کنند؛ اطلاعات بین واسطه‌ها گم نمی‌شود و تصمیم‌ها سریع‌تر گرفته می‌شوند.</p></li>
@@ -964,40 +923,11 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
     </div>
   </section>
 
-  <!-- ═══════════ سخن مشتریان ═══════════ -->
-  <section class="sec" id="voices">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <div class="sec-index"><bdi class="idx">06</bdi><i></i><span class="sec-label">سخن مشتریان</span></div>
-        <h2 class="sec-title">حرف اول را مشتری‌ها می‌زنند.</h2>
-        <p class="sec-lead" style="margin-top:1.2rem">آنچه از همکاری با EROOE می‌ماند، از زبان کسانی که کنار ما ساخته‌اند شنیدنی‌تر است.</p>
-      </header>
-
-      <div class="voice-wrap reveal">
-        <div class="voice-stage" id="voiceStage" aria-live="polite">
-          <span class="voice-mark" aria-hidden="true">«</span>
-          <span class="chip voice-cat" id="voiceCat">پروژهٔ وب</span>
-          <blockquote class="voice-text" id="voiceText">[متن نظر مشتری — پس از دریافت اجازهٔ انتشار]</blockquote>
-          <div class="voice-who">
-            <span class="voice-avatar" aria-hidden="true"><svg viewBox="0 0 30 14" width="26" height="12"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="21" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
-            <div><p class="v-name" id="voiceName">[نام مشتری]</p><p class="v-role" id="voiceRole">[سمت — شرکت]</p></div>
-          </div>
-        </div>
-        <div class="voice-ctrl">
-          <button class="voice-btn" id="voicePrev" aria-label="نظر قبلی"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <button class="voice-btn" id="voiceNext" aria-label="نظر بعدی"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <span class="voice-count" id="voiceCount" dir="ltr">۰۱ / ۰۳</span>
-        </div>
-      </div>
-      <p class="note reveal"><span class="tag">در انتظار اطلاعات</span> نظرهای واقعی مشتریان، پس از دریافت اجازهٔ انتشار، جایگزین می‌شوند.</p>
-    </div>
-  </section>
-
   <!-- ═══════════ سؤالات متداول ═══════════ -->
   <section class="sec" id="faq">
     <div class="wrap faq-grid">
       <aside class="faq-aside">
-        <div class="sec-index"><bdi class="idx">07</bdi><i></i><span class="sec-label">سؤالات متداول</span></div>
+        <div class="sec-index"><bdi class="idx">06</bdi><i></i><span class="sec-label">سؤالات متداول</span></div>
         <h2 class="sec-title">پرسش‌های پرتکرار.</h2>
         <div class="faq-card reveal">
           <h3>پرسش دیگری دارید؟</h3>
@@ -1011,7 +941,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
             <bdi class="idx">01</bdi><span class="faq-t">قدم اول برای شروع همکاری چیست؟</span>
             <span class="faq-plus"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span>
           </button></h3>
-          <div class="faq-a" id="fq1"><div><p>کافی است از طریق فرم تماس یا <span class="ph">[ایمیل رسمی]</span> پیام بدهید؛ یک جلسهٔ معارفهٔ کوتاه می‌گذاریم، نیاز شما را می‌شنویم و در ادامه، پیشنهاد فنی و برآورد مکتوب ارائه می‌کنیم.</p></div></div>
+          <div class="faq-a" id="fq1"><div><p>کافی است از طریق فرم تماس یا <a href="mailto:prm.na1391@gmail.com" dir="ltr">prm.na1391@gmail.com</a> پیام بدهید؛ یک جلسهٔ معارفهٔ کوتاه می‌گذاریم، نیاز شما را می‌شنویم و در ادامه، پیشنهاد فنی و برآورد مکتوب ارائه می‌کنیم.</p></div></div>
         </li>
         <li class="faq-item">
           <h3><button class="faq-q" aria-expanded="false" aria-controls="fq2">
@@ -1056,25 +986,15 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
   <section class="sec" id="careers">
     <div class="wrap">
       <header class="sec-head reveal">
-        <div class="sec-index"><bdi class="idx">08</bdi><i></i><span class="sec-label">فرصت‌های شغلی</span></div>
+        <div class="sec-index"><bdi class="idx">07</bdi><i></i><span class="sec-label">فرصت‌های شغلی</span></div>
         <h2 class="sec-title">بیایید با هم بسازیم.</h2>
         <p class="sec-lead" style="margin-top:1.2rem">به آدم‌های کنجکاو، باوسواس و اهل ساختن نیاز داریم؛ اگر چنین هستید، جای شما این‌جاست.</p>
       </header>
       <div class="job-grid">
         <article class="job-card reveal">
-          <div class="job-head"><h3 class="job-title ph">[عنوان موقعیت]</h3><span class="chip ph">[نوع همکاری]</span></div>
-          <p class="job-desc">شرح کامل موقعیت، مسئولیت‌ها و مهارت‌های موردنیاز، پس از نهایی‌شدن در این بخش درج می‌شود.</p>
-          <a href="#contact" class="btn btn-primary btn-sm">ارسال درخواست <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </article>
-        <article class="job-card reveal" style="--d:.07s">
-          <div class="job-head"><h3 class="job-title ph">[عنوان موقعیت]</h3><span class="chip ph">[نوع همکاری]</span></div>
-          <p class="job-desc">شرح کامل موقعیت، مسئولیت‌ها و مهارت‌های موردنیاز، پس از نهایی‌شدن در این بخش درج می‌شود.</p>
-          <a href="#contact" class="btn btn-primary btn-sm">ارسال درخواست <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </article>
-        <article class="job-card reveal" style="--d:.14s">
-          <div class="job-head"><h3 class="job-title ph">[عنوان موقعیت]</h3><span class="chip ph">[نوع همکاری]</span></div>
-          <p class="job-desc">شرح کامل موقعیت، مسئولیت‌ها و مهارت‌های موردنیاز، پس از نهایی‌شدن در این بخش درج می‌شود.</p>
-          <a href="#contact" class="btn btn-primary btn-sm">ارسال درخواست <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="job-head"><h3 class="job-title">همکاری پروژه‌ای</h3><span class="chip">دورکاری · پروژه‌ای</span></div>
+          <p class="job-desc">در حال حاضر موقعیت تمام‌وقت باز نداریم؛ اما برای همکاری پروژه‌ای با طراح محصول، توسعه‌دهندهٔ وب و موبایل و متخصص داده همیشه جا داریم. رزومه و نمونه‌کارتان را برای ما بفرستید.</p>
+          <a href="mailto:prm.na1391@gmail.com?subject=Resume%20%E2%80%94%20EROOE" class="btn btn-primary btn-sm">ارسال رزومه <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </article>
         <div class="job-open reveal">
           <div>
@@ -1084,7 +1004,6 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
           <a href="#contact" class="btn btn-ghost">درخواست سراسری <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
-      <p class="note reveal"><span class="tag">در انتظار اطلاعات</span> فهرست موقعیت‌های رسمی، پس از نهایی‌شدن ساختار تیم منتشر می‌شود.</p>
     </div>
   </section>
 
@@ -1092,37 +1011,36 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
   <section class="sec" id="insights">
     <div class="wrap">
       <header class="sec-head reveal">
-        <div class="sec-index"><bdi class="idx">09</bdi><i></i><span class="sec-label">بینش‌ها</span></div>
+        <div class="sec-index"><bdi class="idx">08</bdi><i></i><span class="sec-label">بینش‌ها</span></div>
         <h2 class="sec-title">آنچه در مسیر ساختن یاد می‌گیریم.</h2>
-        <p class="sec-lead" style="margin-top:1.2rem">تجربه‌ها، یادداشت‌های فنی و درس‌های پروژه‌ها — به‌زودی این‌جا منتشر می‌شود.</p>
+        <p class="sec-lead" style="margin-top:1.2rem">یادداشت‌های کوتاه دربارهٔ روش کار، تصمیم‌های فنی و درس‌هایی که در مسیر ساختن محصول یاد می‌گیریم.</p>
       </header>
       <div class="post-grid">
         <article class="post-card reveal">
-          <div class="post-media"><img src="https://picsum.photos/seed/erooe-b1/1200/675.jpg" alt="تصویر شاخص مقالهٔ نمونهٔ ۰۱" width="1200" height="675" loading="lazy" decoding="async"></div>
+          <div class="post-media" style="display:grid;place-items:center"><bdi aria-hidden="true" style="font-size:3rem;color:var(--copper);opacity:.55">۰۱</bdi></div>
           <div class="post-body">
-            <div class="post-meta"><span class="chip ph">[موضوع]</span><span class="ph">[تاریخ انتشار]</span></div>
-            <h3 class="post-title">مقالهٔ نمونهٔ ۰۱</h3>
-            <p class="post-ex">خلاصهٔ دو-سه خطی مقاله در این بخش قرار می‌گیرد؛ متن کامل پس از انتشار رسمی فعال می‌شود.</p>
+            <div class="post-meta"><span class="chip">روش کار</span><span>یادداشت کوتاه</span></div>
+            <h3 class="post-title">قبل از کد، مسئله را بنویس</h3>
+            <p class="post-ex">یک صفحه توضیحِ روشن از مسئله، بیشتر از صد صفحه کدِ زودهنگام از پروژه محافظت می‌کند. هر پروژه را با جملهٔ مسئله و معیار موفقیت شروع می‌کنیم.</p>
           </div>
         </article>
         <article class="post-card reveal" style="--d:.07s">
-          <div class="post-media"><img src="https://picsum.photos/seed/erooe-b2/1200/675.jpg" alt="تصویر شاخص مقالهٔ نمونهٔ ۰۲" width="1200" height="675" loading="lazy" decoding="async"></div>
+          <div class="post-media" style="display:grid;place-items:center"><bdi aria-hidden="true" style="font-size:3rem;color:var(--copper);opacity:.55">۰۲</bdi></div>
           <div class="post-body">
-            <div class="post-meta"><span class="chip ph">[موضوع]</span><span class="ph">[تاریخ انتشار]</span></div>
-            <h3 class="post-title">مقالهٔ نمونهٔ ۰۲</h3>
-            <p class="post-ex">خلاصهٔ دو-سه خطی مقاله در این بخش قرار می‌گیرد؛ متن کامل پس از انتشار رسمی فعال می‌شود.</p>
+            <div class="post-meta"><span class="chip">فرایند</span><span>یادداشت کوتاه</span></div>
+            <h3 class="post-title">تحویل مرحله‌ای، ریسک را کم می‌کند</h3>
+            <p class="post-ex">به‌جای یک تحویل بزرگ در پایان، هر مرحله چیزی قابل‌دیدن و قابل‌آزمایش تحویل می‌دهد؛ بازخورد زودتر می‌رسد و مسیر در همان ابتدا اصلاح می‌شود.</p>
           </div>
         </article>
         <article class="post-card reveal" style="--d:.14s">
-          <div class="post-media"><img src="https://picsum.photos/seed/erooe-b3/1200/675.jpg" alt="تصویر شاخص مقالهٔ نمونهٔ ۰۳" width="1200" height="675" loading="lazy" decoding="async"></div>
+          <div class="post-media" style="display:grid;place-items:center"><bdi aria-hidden="true" style="font-size:3rem;color:var(--copper);opacity:.55">۰۳</bdi></div>
           <div class="post-body">
-            <div class="post-meta"><span class="chip ph">[موضوع]</span><span class="ph">[تاریخ انتشار]</span></div>
-            <h3 class="post-title">مقالهٔ نمونهٔ ۰۳</h3>
-            <p class="post-ex">خلاصهٔ دو-سه خطی مقاله در این بخش قرار می‌گیرد؛ متن کامل پس از انتشار رسمی فعال می‌شود.</p>
+            <div class="post-meta"><span class="chip">کیفیت</span><span>یادداشت کوتاه</span></div>
+            <h3 class="post-title">کیفیت یعنی معیار، نه حس</h3>
+            <p class="post-ex">«به‌نظر خوب است» معیار نیست. سرعت، دسترس‌پذیری، پوشش تست و تجربهٔ کاربر باید عدد و آستانه داشته باشند تا کیفیت قابل بررسی و دفاع باشد.</p>
           </div>
         </article>
       </div>
-      <p class="note reveal"><span class="tag">محتوای نمونه</span> با انتشار نخستین مقاله‌های رسمی، این بخش جایگزین می‌شود.</p>
     </div>
   </section>
 
@@ -1140,7 +1058,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
   <section class="sec" id="contact" style="border-top:0">
     <div class="wrap">
       <header class="sec-head reveal">
-        <div class="sec-index"><bdi class="idx">10</bdi><i></i><span class="sec-label">تماس با ما</span></div>
+        <div class="sec-index"><bdi class="idx">09</bdi><i></i><span class="sec-label">تماس با ما</span></div>
         <h2 class="sec-title">این‌جا نقطهٔ تماس ماست.</h2>
         <p class="sec-lead" style="margin-top:1.2rem">چه ایده‌ای در سر دارید و چه فقط می‌خواهید گفت‌وگو را شروع کنید؛ فرم زیر را پر کنید یا از راه‌های دیگر با ما در تماس باشید.</p>
       </header>
@@ -1193,46 +1111,28 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
 
           <div class="form-success" id="formSuccess" hidden>
             <span class="fs-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
-            <h3>پیام شما ثبت شد.</h3>
-            <p>سپاس از اعتماد شما؛ کارشناسان ما در نخستین فرصت — حداکثر <span class="ph">[زمان پاسخ‌دهی]</span> — با شما تماس می‌گیرند.</p>
-            <p class="note"><span class="tag">نسخهٔ نمایشی</span> در این پیش‌نمایش، پیام به سرور ارسال نمی‌شود؛ در استقرار نهایی به سرویس ایمیل یا CRM شرکت متصل خواهد شد.</p>
+            <h3>پیام شما آمادهٔ ارسال شد.</h3>
+            <p>برنامهٔ ایمیل شما با متن پیام باز شد؛ برای رسیدن پیام به ما، همان‌جا دکمهٔ «ارسال» را بزنید. در نخستین فرصت — حداکثر یک روز کاری — پاسخ می‌دهیم.</p>
+            <p class="note"><span class="tag">راهنما</span> اگر برنامهٔ ایمیل باز نشد، پیام را مستقیم به <a href="mailto:prm.na1391@gmail.com" dir="ltr">prm.na1391@gmail.com</a> بفرستید.</p>
             <button class="btn btn-ghost btn-sm" id="resetForm">ارسال پیام دیگر</button>
           </div>
         </div>
 
         <aside class="c-info reveal" style="--d:.1s">
           <div class="c-info-item">
-            <span class="c-ic"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span>
-            <div><h3>نشانی</h3><p class="ph">[نشانی دفتر مرکزی]</p></div>
-          </div>
-          <div class="c-info-item">
-            <span class="c-ic"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <div><h3>تلفن</h3><p class="ph">[شمارهٔ تماس]</p></div>
-          </div>
-          <div class="c-info-item">
             <span class="c-ic"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span>
-            <div><h3>ایمیل</h3><p class="ph">[ایمیل رسمی]</p></div>
+            <div><h3>ایمیل</h3><p><a href="mailto:prm.na1391@gmail.com" dir="ltr">prm.na1391@gmail.com</a></p></div>
           </div>
           <div class="c-info-item">
             <span class="c-ic"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span>
-            <div><h3>ساعت پاسخ‌گویی</h3><p class="ph">[روزها و ساعت کاری]</p></div>
+            <div><h3>زمان پاسخ‌گویی</h3><p>در نخستین فرصت، حداکثر یک روز کاری</p></div>
           </div>
 
           <div class="c-social">
-            <h3 class="mini-label">شبکه‌های اجتماعی</h3>
-            <div class="chips">
-              <button class="soc" data-soc="لینکدین">لینکدین</button>
-              <button class="soc" data-soc="اینستاگرام">اینستاگرام</button>
-              <button class="soc" data-soc="تلگرام">تلگرام</button>
-              <button class="soc" data-soc="ایکس">ایکس</button>
-            </div>
+            <h3 class="mini-label">شروع سریع</h3>
+            <a class="btn btn-primary btn-sm" href="mailto:prm.na1391@gmail.com" style="margin-top:.9rem">ارسال ایمیل مستقیم <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
 
-          <div class="map-ph">
-            <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
-            <span>پس از تأیید نشانی، نقشهٔ تعاملی محل دفتر در این بخش قرار می‌گیرد.</span>
-            <span class="tag">در انتظار اطلاعات</span>
-          </div>
         </aside>
       </div>
     </div>
@@ -1248,8 +1148,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
         <a href="#home">خانه</a><a href="#about">درباره ما</a><a href="#services">خدمات</a><a href="#projects">پروژه‌ها</a><a href="#process">فرایند همکاری</a><a href="#faq">سؤالات متداول</a><a href="#careers">فرصت‌های شغلی</a><a href="#insights">بینش‌ها</a><a href="#contact">تماس با ما</a>
       </nav>
       <div class="foot-contact">
-        <span class="ph">[ایمیل رسمی]</span>
-        <span class="ph">[شمارهٔ تماس]</span>
+        <a href="mailto:prm.na1391@gmail.com" dir="ltr">prm.na1391@gmail.com</a>
       </div>
     </div>
     <div class="foot-base">
@@ -1265,7 +1164,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
   <div class="modal-back" data-close></div>
   <div class="modal-panel">
     <button class="modal-x" id="pmClose" data-close aria-label="بستن"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
-    <div class="pm-head"><span class="tag">محتوای نمونه — در انتظار اطلاعات پروژهٔ واقعی</span></div>
+    <div class="pm-head"><span class="tag">پروژهٔ اختصاصی EROOE</span></div>
     <div class="pm-media"><img id="pmImg" src="" alt="" width="1600" height="900"></div>
     <div class="pm-body">
       <div class="pm-meta">
@@ -1279,7 +1178,7 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
         <div><h4 class="mini-label">راهکار</h4><p id="pmSo"></p></div>
         <div><h4 class="mini-label">نتیجه</h4><p id="pmRe"></p></div>
       </div>
-      <div class="pm-stack"><h4 class="mini-label">فناوری‌ها</h4><ul class="chips" id="pmStack" style="margin-top:.8rem"></ul></div>
+      <div class="pm-stack"><h4 class="mini-label">حوزه‌های اجرا</h4><ul class="chips" id="pmStack" style="margin-top:.8rem"></ul></div>
       <div class="pm-foot"><button class="btn btn-primary" id="pmCta">گفت‌وگو دربارهٔ پروژهٔ مشابه <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
     </div>
   </div>
@@ -1297,27 +1196,27 @@ input::placeholder,textarea::placeholder{color:#6E6C69}
       <div>
         <p class="asman-kicker">محصول اختصاصی <bdi dir="ltr">EROOE</bdi></p>
         <h1 class="asman-title">پیام‌های آسمان</h1>
-        <p class="asman-sub">پیام‌رسانِ موبایلِ ساختهٔ EROOE؛ ساده، سریع و فارسی‌دوستانه — پیامی که مثل ستاره‌ها بالا می‌رود و می‌ماند. [تگ‌لاین نهایی پس از تأیید]</p>
+        <p class="asman-sub">پیام‌رسانِ موبایلِ ساختهٔ EROOE؛ ساده، سریع و فارسی‌دوستانه — پیامی که مثل ستاره‌ها بالا می‌رود و می‌ماند.</p>
         <div class="asman-cta">
-          <a class="btn btn-primary" id="asmanLaunch" href="asman.html">باز کردن اپلیکیشن <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button type="button" class="btn btn-primary" id="asmanLaunch" disabled>اپلیکیشن به‌زودی منتشر می‌شود</button>
           <button class="btn btn-ghost" id="asmanDetails">مشخصات پروژه</button>
         </div>
-        <p class="note" style="margin-top:1.6rem"><span class="tag">در انتظار اطلاعات</span> اسکرین‌شات و مشخصات نهایی، پس از تأیید انتشار جایگزین می‌شوند.</p>
+        <p class="note" style="margin-top:1.6rem"><span class="tag">به‌زودی</span> نسخهٔ نخست در حال آماده‌سازی است؛ تصاویر و مشخصات نهایی همراه با انتشار اعلام می‌شود.</p>
       </div>
       <div class="asman-phone" aria-hidden="true">
         <svg viewBox="0 0 100 100" width="84" height="84"><circle cx="50" cy="50" r="41" fill="none" stroke="#E9E7E4" stroke-width="6"/><circle cx="50" cy="50" r="11" fill="#D63A42"/></svg>
-        <span class="asman-screen-note">اسکرین‌شات رابط کاربری در این بخش قرار می‌گیرد</span>
+        <span class="asman-screen-note">پیش‌نمایش رابط کاربری، همراه با انتشار نسخهٔ نخست</span>
       </div>
     </div>
     <div class="asman-feats" id="asmanFeatSec">
-      <div class="asman-feat"><h3 class="ph">[ویژگی ۱]</h3><p>شرح کوتاه ویژگی پس از نهایی‌شدن در این بخش درج می‌شود.</p></div>
-      <div class="asman-feat"><h3 class="ph">[ویژگی ۲]</h3><p>شرح کوتاه ویژگی پس از نهایی‌شدن در این بخش درج می‌شود.</p></div>
-      <div class="asman-feat"><h3 class="ph">[ویژگی ۳]</h3><p>شرح کوتاه ویژگی پس از نهایی‌شدن در این بخش درج می‌شود.</p></div>
+      <div class="asman-feat"><h3>گفت‌وگوی ساده</h3><p>رابطی روشن و کم‌شلوغ؛ نوشتن، فرستادن و پیگیری گفت‌وگو بدون گم شدن در منوها.</p></div>
+      <div class="asman-feat"><h3>سرعت و پایداری</h3><p>تمرکز بر عملکرد روان و اتصال پایدار، حتی روی شبکه‌های ضعیف و گوشی‌های میان‌رده.</p></div>
+      <div class="asman-feat"><h3>فارسی، درست و طبیعی</h3><p>چیدمان راست‌به‌چپ و جزئیات نوشتاری فارسی، از تایپوگرافی تا اعداد و نشانه‌ها.</p></div>
     </div>
     <div class="asman-meta">
       <div><h3 class="mini-label">دسته</h3><p>اپلیکیشن موبایل · پیام‌رسان</p></div>
-      <div><h3 class="mini-label">سال</h3><p class="ph">[سال انتشار]</p></div>
-      <div><h3 class="mini-label">فناوری‌ها</h3><p class="ph">[فناوری اصلی] · [فناوری ۲]</p></div>
+      <div><h3 class="mini-label">وضعیت</h3><p>در حال توسعه</p></div>
+      <div><h3 class="mini-label">مخاطب</h3><p>کاربران فارسی‌زبان</p></div>
     </div>
     <div class="asman-final">
       <p>برای همکاری در توسعهٔ این محصول یا ساخت اپلیکیشن مشابه، با ما در تماس باشید.</p>
@@ -1467,24 +1366,12 @@ $$('.team-row').forEach(row=>{
 });
 
 /* ---------- دادهٔ پروژه‌ها ---------- */
-const SO='رویکرد EROOE، معماری انتخاب‌شده و تصمیم‌های کلیدی اجرا — همراه با دلیل هر تصمیم — در این بخش توضیح داده می‌شود.';
-const RE='نتایج کمّی و کیفی پروژه؛ شاخص‌هایی که نشان می‌دهند راه‌حل چه تأثیری بر کسب‌وکار گذاشته است.';
 const PROJECTS={
-  p1:{t:'پروژهٔ نمونهٔ ۰۱',cat:'وب',year:'[سال]',client:'[نام کارفرما]',img:'https://picsum.photos/seed/erooe-p1/1600/1000.jpg',
-    ch:'مسئلهٔ اصلی کسب‌وکار کارفرما، محدودیت‌های فنی و اهداف قابل‌سنجش پروژه در این بخش شرح داده می‌شود.',so:SO,re:RE,stack:['[فناوری اصلی]','[فناوری ۲]','[فناوری ۳]']},
-  p2:{t:'اپلیکیشن پیام‌های آسمان',cat:'موبایل',year:'[سال]',client:'[کارفرما / محصول اختصاصی EROOE]',img:'https://picsum.photos/seed/erooe-asman/1200/1050.jpg',
-    ch:'ایدهٔ اولیه، ساختن یک پیام‌رسانِ ساده، سریع و فارسی‌دوستانه بود؛ شرح کامل چالش‌ها، اهداف محصول و مخاطبان آن در این بخش قرار می‌گیرد.',
-    so:'طراحی تجربهٔ کاربری روان و پیاده‌سازی با تمرکز بر پایداری و عملکرد؛ جزئیات معماری، فناوری‌ها و تصمیم‌های کلیدی اجرا در این بخش توضیح داده می‌شود.',
-    re:'وضعیت انتشار، بازخورد کاربران و نقشهٔ راه نسخه‌های بعدی، پس از نهایی‌شدن در این بخش درج می‌شود.',
-    stack:['[فناوری اصلی]','[فناوری ۲]','[فناوری ۳]']},
-  p3:{t:'پروژهٔ نمونهٔ ۰۳',cat:'داده',year:'[سال]',client:'[نام کارفرما]',img:'https://picsum.photos/seed/erooe-p3/1200/1050.jpg',
-    ch:'وضعیت پراکندهٔ داده‌ها و نبودِ نمای واحد از عملیات، نقطهٔ شروع این پروژه بوده است.',so:SO,re:RE,stack:['[فناوری اصلی]','[فناوری ۲]','[فناوری ۳]']},
-  p4:{t:'پروژهٔ نمونهٔ ۰۴',cat:'وب',year:'[سال]',client:'[نام کارفرما]',img:'https://picsum.photos/seed/erooe-p4/1600/1000.jpg',
-    ch:'چالش‌های پلتفرم وب از نظر مقیاس‌پذیری، سرعت و تجربهٔ کاربر در این بخش توضیح داده می‌شود.',so:SO,re:RE,stack:['[فناوری اصلی]','[فناوری ۲]','[فناوری ۳]']},
-  p5:{t:'پروژهٔ نمونهٔ ۰۵',cat:'برندینگ',year:'[سال]',client:'[نام کارفرما]',img:'https://picsum.photos/seed/erooe-p5/1440/960.jpg',
-    ch:'بازتعریف هویت بصری و زبان برند برای هم‌راستا شدن با اهداف جدید کسب‌وکار.',so:SO,re:RE,stack:['[فناوری اصلی]','[فناوری ۲]','[فناوری ۳]']},
-  p6:{t:'پروژهٔ نمونهٔ ۰۶',cat:'موبایل',year:'[سال]',client:'[نام کارفرما]',img:'https://picsum.photos/seed/erooe-p6/1440/960.jpg',
-    ch:'طراحی یک تجربهٔ موبایل روان برای مخاطبان جدید؛ اهداف و موانع در این بخش شرح داده می‌شود.',so:SO,re:RE,stack:['[فناوری اصلی]','[فناوری ۲]','[فناوری ۳]']}
+  p2:{t:'اپلیکیشن پیام‌های آسمان',cat:'موبایل',year:'۱۴۰۵',client:'محصول اختصاصی EROOE',img:'',
+    ch:'ساختن یک پیام‌رسان فارسی که ساده و سریع باشد و تجربه‌اش برای کاربر فارسی‌زبان طبیعی و بی‌دردسر بماند.',
+    so:'طراحی تجربهٔ کاربری از صفر، معماری سبک و ماژولار، و توسعهٔ مرحله‌ای با بازخورد زودهنگام کاربران.',
+    re:'نسخهٔ نخست در حال آماده‌سازی است؛ پس از انتشار، بازخورد کاربران و نقشهٔ راه نسخه‌های بعدی همین‌جا به‌روز می‌شود.',
+    stack:['اپلیکیشن موبایل','تجربهٔ کاربری','پیام‌رسان']}
 };
 
 /* ---------- فیلتر پروژه‌ها ---------- */
@@ -1512,7 +1399,9 @@ function openModal(id){
   $('#pmCh').textContent=d.ch;
   $('#pmSo').textContent=d.so;
   $('#pmRe').textContent=d.re;
-  const img=$('#pmImg'); img.src=d.img; img.alt='نمایی بزرگ‌شده از '+d.t;
+  const img=$('#pmImg'); const media=img.parentElement;
+  if(d.img){img.src=d.img;img.alt='نمایی بزرگ‌شده از '+d.t;media.hidden=false}
+  else{img.removeAttribute('src');img.alt='';media.hidden=true}
   $('#pmStack').innerHTML=d.stack.map(s=>'<li class="chip ph">'+s+'</li>').join('');
   lastFocus=document.activeElement;
   modal.hidden=false;
@@ -1588,14 +1477,13 @@ form.addEventListener('submit',e=>{
     toast('لطفاً موارد مشخص‌شده در فرم را برطرف کنید.');
     return;
   }
-  sendBtn.disabled=true;
-  sendBtn.classList.add('is-loading');
-  sendBtn.querySelector('span').textContent='در حال ارسال…';
-  setTimeout(()=>{
-    form.hidden=true;
-    $('#formSuccess').hidden=false;
-    toast('پیام شما ثبت شد؛ سپاس از اعتماد شما.','check');
-  },1100);
+  const name=F.name.el.value.trim(),email=F.email.el.value.trim(),phone=F.phone.el.value.trim(),subject=F.subject.el.value,msg=F.message.el.value.trim();
+  const body='نام: '+name+'\nایمیل: '+email+(phone?'\nتلفن: '+phone:'')+'\n\n'+msg;
+  const mail='mailto:prm.na1391@gmail.com?subject='+encodeURIComponent('تماس از سایت EROOE — '+subject)+'&body='+encodeURIComponent(body);
+  window.location.href=mail;
+  form.hidden=true;
+  $('#formSuccess').hidden=false;
+  toast('پنجرهٔ ایمیل باز شد؛ برای ارسال، همان‌جا «ارسال» را بزنید.','check');
 });
  $('#resetForm').addEventListener('click',()=>{
   $('#formSuccess').hidden=true;
@@ -1609,46 +1497,11 @@ form.addEventListener('submit',e=>{
   $('#fName').focus();
 });
 
-/* ---------- شبکه‌های اجتماعی ---------- */
-$$('.soc').forEach(b=>b.addEventListener('click',()=>{
-  toast('صفحهٔ رسمی '+b.dataset.soc+' به‌زودی این‌جا فعال می‌شود.');
-}));
-
 /* ---------- فعال‌شدن گام‌های فرایند ---------- */
 const stObs=new IntersectionObserver(es=>{
   es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-active');stObs.unobserve(e.target)}});
 },{threshold:.45});
 $$('.proc-step').forEach(s=>stObs.observe(s));
-
-/* ---------- کاروسل سخن مشتریان ---------- */
-const VOICES=[
-  {cat:'پروژهٔ وب',text:'[متن نظر مشتری — پس از دریافت اجازهٔ انتشار]',name:'[نام مشتری]',role:'[سمت — شرکت]'},
-  {cat:'پروژهٔ موبایل',text:'[متن نظر مشتری — پس از دریافت اجازهٔ انتشار]',name:'[نام مشتری]',role:'[سمت — شرکت]'},
-  {cat:'پروژهٔ داده',text:'[متن نظر مشتری — پس از دریافت اجازهٔ انتشار]',name:'[نام مشتری]',role:'[سمت — شرکت]'}
-];
-let vIdx=0,vBusy=false;
-const pad2=n=>String(n).padStart(2,'0');
-function renderVoice(){
-  $('#voiceCat').textContent=VOICES[vIdx].cat;
-  $('#voiceText').textContent=VOICES[vIdx].text;
-  $('#voiceName').textContent=VOICES[vIdx].name;
-  $('#voiceRole').textContent=VOICES[vIdx].role;
-  $('#voiceCount').textContent=fa(pad2(vIdx+1))+' / '+fa(pad2(VOICES.length));
-}
-function goVoice(dir){
-  if(vBusy)return; vBusy=true;
-  const stage=$('#voiceStage');
-  stage.classList.add('is-out');
-  setTimeout(()=>{
-    vIdx=(vIdx+dir+VOICES.length)%VOICES.length;
-    renderVoice();
-    stage.classList.remove('is-out');
-    setTimeout(()=>{vBusy=false},320);
-  },prefersReduced?10:300);
-}
-renderVoice();
- $('#voiceNext').addEventListener('click',()=>goVoice(1));
- $('#voicePrev').addEventListener('click',()=>goVoice(-1));
 
 /* ---------- آکاردئون سؤالات متداول ---------- */
 $$('.faq-item').forEach(item=>{
@@ -1663,13 +1516,12 @@ $$('.faq-item').forEach(item=>{
 /* 👇 فقط همین یک خط را تنظیم کنید:
    محلی: نام فایل اپ کنار index.html (مثلاً asman.html)
    آنلاین: آدرس کامل، مثلاً https://erooe-asman.netlify.app */
-const ASMAN_APP_URL='asman.html';
+const ASMAN_APP_URL='';
 
 const asmanPage=$('#asmanPage'),asmanSky=$('#asmanSky');
 let asmanOpen=false,starsBuilt=false;
 const launch=$('#asmanLaunch');
-launch.href=ASMAN_APP_URL;
-if(/^https?:/i.test(ASMAN_APP_URL)){launch.target='_blank';launch.rel='noopener'}
+if(launch&&launch.tagName==='A'){launch.href=ASMAN_APP_URL;if(/^https?:/i.test(ASMAN_APP_URL)){launch.target='_blank';launch.rel='noopener'}}
 
 function buildStars(){
   if(starsBuilt)return;starsBuilt=true;
