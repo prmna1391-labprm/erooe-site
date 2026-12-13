@@ -1270,7 +1270,7 @@ const prefersReduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pointerFine=matchMedia('(hover: hover) and (pointer: fine)').matches;
 const FA='۰۱۲۳۴۵۶۷۸۹';
 const fa=n=>String(n).replace(/\d/g,d=>FA[+d]);
-const toNum=s=>{const m=String(s).replace(/[۰-۹]/g,ch=>FA[+ch]);const v=parseFloat(m);return isNaN(v)?0:v;};
+const toNum=s=>{const m=String(s).replace(/[۰-۹]/g,c=>String(FA.indexOf(c)));const v=parseFloat(m);return isNaN(v)?0:v;};
 function faNum(n){
   const v=Number.isFinite(n)?Math.round(n*1e8)/1e8:0;
   const s=String(v);
@@ -1349,18 +1349,11 @@ if(calcBox){
   const state={cur:'۰',acc:null,op:null,fresh:true};
   function render(){disp.textContent=state.cur;}
   function inputDigit(d){
-    const dv=d.replace(/[۰-۹]/g,ch=>FA[+ch]);
+    const dv=d;
     if(state.cur==='خطا'){state.cur='۰';}
     if(state.fresh){state.cur=dv;state.fresh=false;render();return;}
-    const digits=state.cur.replace(/[۰-۹.]/g,'');
-    if(digits.length<12){
-      let next=state.cur;
-      const hasDot=next.includes('.');
-      const dotIdx=hasDot?next.indexOf('.'):-1;
-      const intP=hasDot?next.slice(0,dotIdx):next;
-      const fracP=hasDot?next.slice(dotIdx+1):'';
-      if(fracP.length>=8)return render();
-      state.cur=(hasDot?intP+'.':'')+dv;
+    if(state.cur.replace(/[۰-۹.]/g,'').length<12){
+      state.cur=state.cur+dv;
     }
     state.fresh=false;
     render();
@@ -1379,6 +1372,7 @@ if(calcBox){
     }
     state.acc=toNum(state.cur);
     state.op=o;
+    state.cur='۰';
     state.fresh=true;
     render();
   }
@@ -1399,7 +1393,7 @@ function runConv(){
   const v=toNum(val.value);
   const f=FACT[from.value],t=FACT[to.value];
   if(!f||!t){$('#cvOut').textContent='—';return;}
-  $('#cvOut').textContent=faNum(v/f*t)+' '+(ULABEL[to.value]||to.value);
+  $('#cvOut').textContent=faNum(v*(f/t))+' '+(ULABEL[to.value]||to.value);
 }
 const convBox=$('[data-tool="conv"]');
 if(convBox){
