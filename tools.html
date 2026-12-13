@@ -1379,8 +1379,8 @@ if(calcBox){
   $$('.calc-grid button').forEach(btn=>{
     btn.addEventListener('click',()=>{
       const fn=btn.getAttribute('data-fn'),op=btn.getAttribute('data-op'),d=btn.getAttribute('data-d');
-      if(fn==='c'){state.acc=null;state.op=null;state.cur='۰';state.fresh=true;}
-      else if(fn==='back'){state.cur=state.cur.length>1?state.cur.slice(0,-1):'۰';}
+      if(fn==='c'){state.acc=null;state.op=null;state.cur='۰';state.fresh=true;render();}
+      else if(fn==='back'){state.cur=state.cur.length>1?state.cur.slice(0,-1):'۰';render();}
       else if(op){pressOp(op);}
       else if(d){inputDigit(d);}
     });
